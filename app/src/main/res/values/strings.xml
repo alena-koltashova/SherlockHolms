@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Sherlock</string>
+    <string name="settings_title">Настройки</string>
+    <string name="sound_label">Звук</string>
+    <string name="lang_label">Язык приложения</string>
+    <string name="clear_cache">Очистить кэш</string>
+    <string name="reset_progress">Сбросить игровой прогресс</string>
+    <string name="back">← Назад</string>
+</resources>

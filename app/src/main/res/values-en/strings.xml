@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Settings</string>
+    <string name="sound_label">Sound</string>
+    <string name="lang_label">Application Language</string>
+    <string name="clear_cache">Clear Cache</string>
+    <string name="reset_progress">Reset Game Progress</string>
+    <string name="back">← Back</string>
+</resources>
